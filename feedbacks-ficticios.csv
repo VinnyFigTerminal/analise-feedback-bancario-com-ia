@@ -1,0 +1,9 @@
+id,data,canal,servico,nota,comentario
+FB01,2026-10-01,Aplicativo,Pix,2,"A tela ficou carregando depois do envio e não consegui saber se o Pix foi concluído."
+FB02,2026-10-02,Chat,Atendimento,5,"A atendente explicou como ajustar o limite e resolveu minha dúvida na primeira conversa."
+FB03,2026-10-03,Aplicativo,Pix,2,"A transferência apareceu como em processamento sem mostrar onde acompanhar o status."
+FB04,2026-10-04,Chat,Cartão,3,"Consegui bloquear o cartão rapidamente no aplicativo, mas tive de repetir o relato duas vezes no chat."
+FB05,2026-10-05,Aplicativo,Cartão,1,"Apareceram dois lançamentos iguais para uma única compra e ainda não sei se houve cobrança duplicada."
+FB06,2026-10-06,Aplicativo,Extrato,4,"Gostaria de filtrar o extrato pelo tipo de transação antes de exportar."
+FB07,2026-10-07,Chat,Atendimento,2,"O chat foi transferido sem levar o histórico e precisei explicar o problema de novo."
+FB08,2026-10-08,Aplicativo,Pix,5,"Achei o comprovante rapidamente e consegui compartilhá-lo depois da transferência."
